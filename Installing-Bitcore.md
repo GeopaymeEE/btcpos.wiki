@@ -1,0 +1,1 @@
+## How to install Bitcore on Ubuntu 14.06
