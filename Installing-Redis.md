@@ -1,1 +1,1 @@
-## # How to install Redis on Ubuntu 14.06
+##How to install Redis on Ubuntu 14.06
