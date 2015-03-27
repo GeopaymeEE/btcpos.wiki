@@ -1,6 +1,6 @@
-# ##How to install node.js on Ubuntu 14.06
+How to install node.js on Ubuntu 14.06
 
-sudo apt-get update  
+> sudo apt-get update  
 
 ### Next, we will install some needed packages, like so:
 
